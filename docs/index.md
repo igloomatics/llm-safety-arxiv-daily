@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection**|Jiahe Chen et.al.|[2611.37071](http://arxiv.org/abs/2611.37071)|null|
+|**2026-11-26**|**Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security**|Mirza Akhi et.al.|[2611.36622](http://arxiv.org/abs/2611.36622)|null|
+|**2026-11-26**|**Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection**|Aravinda Kashyap et.al.|[2611.36530](http://arxiv.org/abs/2611.36530)|null|
+|**2026-11-26**|**SudoBench: A Contextual Authorization Benchmark for LLM Agents**|Vincent Siu et.al.|[2611.35886](http://arxiv.org/abs/2611.35886)|null|
+|**2026-11-25**|**Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems**|Vishnu Asutosh Dasu et.al.|[2611.35150](http://arxiv.org/abs/2611.35150)|null|
 |**2026-11-25**|**Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems**|Manit Baser et.al.|[2611.34278](http://arxiv.org/abs/2611.34278)|null|
 |**2026-11-25**|**MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance**|Truong Phan et.al.|[2611.34188](http://arxiv.org/abs/2611.34188)|null|
 |**2026-11-25**|**The Detour Is the Danger: Preserving Security During LLM Agent Recovery**|Boyang Ma et.al.|[2611.33605](http://arxiv.org/abs/2611.33605)|null|
@@ -790,6 +795,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**LoRU: Uncertainty Is Relative in LLM Hallucination Detection**|Yuji Zhang et.al.|[2611.36630](http://arxiv.org/abs/2611.36630)|null|
 |**2026-11-19**|**One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination**|Asif Shahriyar Sushmit et.al.|[2611.26336](http://arxiv.org/abs/2611.26336)|null|
 |**2026-11-17**|**Dreaming Up Authors: Factual Prevalence and LLM Hallucinations in Academic Authorship Attribution**|Sijia Zhong et.al.|[2611.23530](http://arxiv.org/abs/2611.23530)|null|
 |**2026-11-16**|**PS-HalluBench: Taxonomy-Driven Benchmarking of LLM Hallucinations in Power Systems**|S. M. Monzurul Hoque Chowdhury et.al.|[2611.22012](http://arxiv.org/abs/2611.22012)|null|
