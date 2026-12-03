@@ -1,4 +1,4 @@
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -17,6 +17,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Multi-Signal Internal-State Online Quality Monitoring for LLM Serving**|Yibo Zhao et.al.|[2612.03021](http://arxiv.org/abs/2612.03021)|null|
+|**2026-12-01**|**AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection**|Leonardo Bruscagini de Lima et.al.|[2612.02318](http://arxiv.org/abs/2612.02318)|null|
+|**2026-12-01**|**Refusal Steering Creates Capable and Dangerous Agents**|Vincent Siu et.al.|[2612.01145](http://arxiv.org/abs/2612.01145)|null|
+|**2026-12-01**|**A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters**|Wenjun Yang et.al.|[2612.00864](http://arxiv.org/abs/2612.00864)|null|
+|**2026-11-30**|**Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection**|Kainan Zhou et.al.|[2612.00409](http://arxiv.org/abs/2612.00409)|null|
+|**2026-11-30**|**What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses**|Abrar Alotaibi et.al.|[2612.00254](http://arxiv.org/abs/2612.00254)|null|
+|**2026-11-29**|**Provenance Laundering in AI-to-AI Information Circulation**|Kazumasa Omote et.al.|[2612.00061](http://arxiv.org/abs/2612.00061)|null|
+|**2026-12-01**|**Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer**|Engin Deniz Alpman et.al.|[2611.41870](http://arxiv.org/abs/2611.41870)|null|
+|**2026-11-30**|**Flowsh: An Information Flow-Controlled Shell for AI Agents**|Juhee Kim et.al.|[2611.41839](http://arxiv.org/abs/2611.41839)|null|
+|**2026-11-30**|**Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation**|Hisham Ali et.al.|[2611.41714](http://arxiv.org/abs/2611.41714)|null|
 |**2026-11-27**|**DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection**|Jiahe Chen et.al.|[2611.37071](http://arxiv.org/abs/2611.37071)|null|
 |**2026-11-26**|**Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security**|Mirza Akhi et.al.|[2611.36622](http://arxiv.org/abs/2611.36622)|null|
 |**2026-11-26**|**Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection**|Aravinda Kashyap et.al.|[2611.36530](http://arxiv.org/abs/2611.36530)|null|
@@ -643,12 +653,18 @@
 |**2026-02-01**|**SMCP: Secure Model Context Protocol**|Xinyi Hou et.al.|[2602.01129](http://arxiv.org/abs/2602.01129)|null|
 |**2026-01-31**|**Bypassing Prompt Injection Detectors through Evasive Injections**|Md Jahedur Rahman et.al.|[2602.00750](http://arxiv.org/abs/2602.00750)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## LLM Alignment
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment**|Jiachao Zhang et.al.|[2612.00961](http://arxiv.org/abs/2612.00961)|null|
+|**2026-12-01**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
+|**2026-11-30**|**Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck**|Danil Gusak et.al.|[2611.40864](http://arxiv.org/abs/2611.40864)|null|
+|**2026-11-29**|**Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task**|Li He et.al.|[2611.39347](http://arxiv.org/abs/2611.39347)|null|
+|**2026-11-28**|**RoTA: Role-Preserving Table Alignment for Frozen LLMs**|Zixuan Zeng et.al.|[2611.38663](http://arxiv.org/abs/2611.38663)|null|
+|**2026-11-28**|**For Research Purpose Only --- Jailbreaking Large Language Models with Jailbreaking Research**|Wenxiang He et.al.|[2611.38450](http://arxiv.org/abs/2611.38450)|null|
 |**2026-11-16**|**Margin Dynamics for Large Language Model Alignment**|Xingzi Xu et.al.|[2611.21766](http://arxiv.org/abs/2611.21766)|null|
 |**2026-11-16**|**Contrastive Activation-Guided Zeroth-Order Preference Optimisation for Memory-Efficient LLM Alignment**|Weiyun Huang et.al.|[2611.20635](http://arxiv.org/abs/2611.20635)|null|
 |**2026-11-11**|**VRMaaS: Verifiable Reward-Model-as-a-Service for Trustworthy LLM Alignment**|Guofu Liao et.al.|[2611.14984](http://arxiv.org/abs/2611.14984)|null|
@@ -803,12 +819,14 @@
 |**2026-01-24**|**Conformal Feedback Alignment: Quantifying Answer-Level Reliability for Robust LLM Alignment**|Tiejin Chen et.al.|[2601.17329](http://arxiv.org/abs/2601.17329)|null|
 |**2026-01-20**|**CommunityBench: Benchmarking Community-Level Alignment across Diverse Groups and Tasks**|Jiayu Lin et.al.|[2601.13669](http://arxiv.org/abs/2601.13669)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## LLM Hallucination
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**Towards LLM-KG Symbiosis for Reducing Factual Hallucinations**|Tommaso Dolci et.al.|[2612.01543](http://arxiv.org/abs/2612.01543)|null|
+|**2026-11-29**|**Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination**|Hillsea Rana et.al.|[2611.39468](http://arxiv.org/abs/2611.39468)|null|
 |**2026-11-26**|**LoRU: Uncertainty Is Relative in LLM Hallucination Detection**|Yuji Zhang et.al.|[2611.36630](http://arxiv.org/abs/2611.36630)|null|
 |**2026-11-19**|**One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination**|Asif Shahriyar Sushmit et.al.|[2611.26336](http://arxiv.org/abs/2611.26336)|null|
 |**2026-11-17**|**Dreaming Up Authors: Factual Prevalence and LLM Hallucinations in Academic Authorship Attribution**|Sijia Zhong et.al.|[2611.23530](http://arxiv.org/abs/2611.23530)|null|
@@ -926,12 +944,14 @@
 |**2026-01-20**|**AI Sycophancy: How Users Flag and Respond**|Kazi Noshin et.al.|[2601.10467](http://arxiv.org/abs/2601.10467)|null|
 |**2026-01-12**|**Automating API Documentation from Crowdsourced Knowledge**|Bonan Kou et.al.|[2601.08036](http://arxiv.org/abs/2601.08036)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## LLM Privacy
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**SABER: Semantics-Anchored Prompt Obfuscation Optimizer Toward Practical LLM Privacy and IP Protection**|Yaxin Li et.al.|[2612.03659](http://arxiv.org/abs/2612.03659)|null|
+|**2026-11-30**|**Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms**|Omar Yahia et.al.|[2611.41054](http://arxiv.org/abs/2611.41054)|null|
 |**2026-11-23**|**Training decision models for simulating human respondents**|Davood Wadi et.al.|[2611.31613](http://arxiv.org/abs/2611.31613)|null|
 |**2026-10-29**|**Measuring Personal Information Exposure in Mental Health-Related Conversations with LLMs**|Synthia Qia Wang et.al.|[2610.41045](http://arxiv.org/abs/2610.41045)|null|
 |**2026-09-28**|**HEAR: Real Voices, Real Bias: A Large-Scale Human-Recorded, Demographically Diverse Benchmark for Audio Language Models**|Shen Yan et.al.|[2609.35952](http://arxiv.org/abs/2609.35952)|null|
@@ -972,5 +992,5 @@
 |**2025-10-21**|**Building Trust in Clinical LLMs: Bias Analysis and Dataset Transparency**|Svetlana Maslenkova et.al.|[2510.18556](http://arxiv.org/abs/2510.18556)|null|
 |**2025-10-12**|**Therapeutic AI and the Hidden Risks of Over-Disclosure: An Embedded AI-Literacy Framework for Mental Health Privacy**|Soraya S. Anvari et.al.|[2510.10805](http://arxiv.org/abs/2510.10805)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
