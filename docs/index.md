@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality**|Amartya Hatua et.al.|[2612.07921](http://arxiv.org/abs/2612.07921)|null|
+|**2026-12-04**|**CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues**|Francisco J. Cortés-Delgado et.al.|[2612.07401](http://arxiv.org/abs/2612.07401)|null|
+|**2026-12-04**|**MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents**|Gongjie Zhang et.al.|[2612.07271](http://arxiv.org/abs/2612.07271)|null|
+|**2026-12-04**|**Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions**|Chen Chen et.al.|[2612.07057](http://arxiv.org/abs/2612.07057)|null|
+|**2026-12-04**|**SoK: Security Benchmarking for Autonomous AI Agents**|Antony Samuel et.al.|[2612.06948](http://arxiv.org/abs/2612.06948)|null|
 |**2026-12-03**|**HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification**|Benoît Ronval et.al.|[2612.05954](http://arxiv.org/abs/2612.05954)|null|
 |**2026-12-03**|**DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance**|Nils Lukas et.al.|[2612.05556](http://arxiv.org/abs/2612.05556)|null|
 |**2026-12-03**|**Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies**|Mukesh Mani Tripathi et.al.|[2612.04847](http://arxiv.org/abs/2612.04847)|null|
@@ -816,6 +821,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples**|Afshin Sadeghi et.al.|[2612.06456](http://arxiv.org/abs/2612.06456)|null|
 |**2026-12-01**|**Towards LLM-KG Symbiosis for Reducing Factual Hallucinations**|Tommaso Dolci et.al.|[2612.01543](http://arxiv.org/abs/2612.01543)|null|
 |**2026-11-29**|**Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination**|Hillsea Rana et.al.|[2611.39468](http://arxiv.org/abs/2611.39468)|null|
 |**2026-11-26**|**LoRU: Uncertainty Is Relative in LLM Hallucination Detection**|Yuji Zhang et.al.|[2611.36630](http://arxiv.org/abs/2611.36630)|null|
