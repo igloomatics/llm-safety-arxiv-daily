@@ -7,6 +7,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**Obfuscation as the Next Stage of Prompt Injections**|Andrei Baroian et.al.|[2612.11588](http://arxiv.org/abs/2612.11588)|null|
+|**2026-12-07**|**Keeping Safety Monitors When the Model Changes**|Antonio-Gabriel Chacón Menke et.al.|[2612.11554](http://arxiv.org/abs/2612.11554)|null|
+|**2026-12-07**|**Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models**|Yusuf Hussein et.al.|[2612.11370](http://arxiv.org/abs/2612.11370)|null|
+|**2026-12-07**|**NXDirection: Bringing the NX-bit to the Residual Stream**|Tamás Vörös et.al.|[2612.11013](http://arxiv.org/abs/2612.11013)|null|
+|**2026-12-06**|**PhysicalHarm: Safety Testing of Foundation Models for Robotics**|Hangtao Zhang et.al.|[2612.10080](http://arxiv.org/abs/2612.10080)|null|
+|**2026-12-06**|**Self-Activating LLM Backdoors**|Harald Semmelrock et.al.|[2612.10049](http://arxiv.org/abs/2612.10049)|null|
+|**2026-12-06**|**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**|Mateo Rojas-Carulla et.al.|[2612.09713](http://arxiv.org/abs/2612.09713)|null|
+|**2026-12-06**|**Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems**|Mohammad Hasan et.al.|[2612.09306](http://arxiv.org/abs/2612.09306)|null|
+|**2026-12-06**|**What's in a style: steering a reasoning model's response to prompt injections**|Michael Mulligan et.al.|[2612.09284](http://arxiv.org/abs/2612.09284)|null|
+|**2026-12-05**|**Sentinel: Vetting Agent Skills at the NLIP Tool Boundary**|Uday Bhardwaj et.al.|[2612.09027](http://arxiv.org/abs/2612.09027)|null|
 |**2026-12-04**|**Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality**|Amartya Hatua et.al.|[2612.07921](http://arxiv.org/abs/2612.07921)|null|
 |**2026-12-04**|**CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues**|Francisco J. Cortés-Delgado et.al.|[2612.07401](http://arxiv.org/abs/2612.07401)|null|
 |**2026-12-04**|**MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents**|Gongjie Zhang et.al.|[2612.07271](http://arxiv.org/abs/2612.07271)|null|
@@ -657,6 +667,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives**|Shugang Hao et.al.|[2612.10364](http://arxiv.org/abs/2612.10364)|null|
 |**2026-12-01**|**FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment**|Jiachao Zhang et.al.|[2612.00961](http://arxiv.org/abs/2612.00961)|null|
 |**2026-12-03**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
 |**2026-11-30**|**Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck**|Danil Gusak et.al.|[2611.40864](http://arxiv.org/abs/2611.40864)|null|
@@ -821,7 +832,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples**|Afshin Sadeghi et.al.|[2612.06456](http://arxiv.org/abs/2612.06456)|null|
+|**2026-12-07**|**LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams**|Frederick von Rönge et.al.|[2612.11563](http://arxiv.org/abs/2612.11563)|null|
+|**2026-12-07**|**Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**|Xiangpeng Deng et.al.|[2612.10185](http://arxiv.org/abs/2612.10185)|null|
+|**2026-12-07**|**Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples**|Afshin Sadeghi et.al.|[2612.06456](http://arxiv.org/abs/2612.06456)|null|
 |**2026-12-01**|**Towards LLM-KG Symbiosis for Reducing Factual Hallucinations**|Tommaso Dolci et.al.|[2612.01543](http://arxiv.org/abs/2612.01543)|null|
 |**2026-11-29**|**Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination**|Hillsea Rana et.al.|[2611.39468](http://arxiv.org/abs/2611.39468)|null|
 |**2026-11-26**|**LoRU: Uncertainty Is Relative in LLM Hallucination Detection**|Yuji Zhang et.al.|[2611.36630](http://arxiv.org/abs/2611.36630)|null|
