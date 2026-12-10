@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|null|
+|**2026-12-09**|**Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents**|Harini Dandu et.al.|[2612.15167](http://arxiv.org/abs/2612.15167)|null|
+|**2026-12-09**|**Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control**|Chandan Vedavyas et.al.|[2612.14289](http://arxiv.org/abs/2612.14289)|null|
+|**2026-12-09**|**BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**|Xinlong Xu et.al.|[2612.14246](http://arxiv.org/abs/2612.14246)|null|
+|**2026-12-08**|**GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests**|Daniele Comi et.al.|[2612.14080](http://arxiv.org/abs/2612.14080)|null|
 |**2026-12-08**|**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**|Sai Yashwant et.al.|[2612.13226](http://arxiv.org/abs/2612.13226)|null|
 |**2026-12-08**|**LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**|Baicheng Chen et.al.|[2612.12681](http://arxiv.org/abs/2612.12681)|null|
 |**2026-12-08**|**Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens**|Hemanth HM et.al.|[2612.12539](http://arxiv.org/abs/2612.12539)|null|
@@ -672,6 +677,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|Ruoxi Liu et.al.|[2612.15402](http://arxiv.org/abs/2612.15402)|null|
 |**2026-12-07**|**Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives**|Shugang Hao et.al.|[2612.10364](http://arxiv.org/abs/2612.10364)|null|
 |**2026-12-01**|**FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment**|Jiachao Zhang et.al.|[2612.00961](http://arxiv.org/abs/2612.00961)|null|
 |**2026-12-03**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
