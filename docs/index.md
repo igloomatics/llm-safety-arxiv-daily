@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
+|**2026-12-11**|**Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification**|Bence Korpa et.al.|[2612.18826](http://arxiv.org/abs/2612.18826)|null|
+|**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
+|**2026-12-11**|**RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents**|Xiangcheng Zhan et.al.|[2612.18054](http://arxiv.org/abs/2612.18054)|null|
+|**2026-12-11**|**TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection**|Ruofan Liu et.al.|[2612.17952](http://arxiv.org/abs/2612.17952)|null|
 |**2026-12-10**|**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**|Yifei Wang et.al.|[2612.16134](http://arxiv.org/abs/2612.16134)|null|
 |**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|null|
 |**2026-12-09**|**Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents**|Harini Dandu et.al.|[2612.15167](http://arxiv.org/abs/2612.15167)|null|
@@ -678,11 +683,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
 |**2026-12-09**|**VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation**|Saeid Rajabi et.al.|[2612.15841](http://arxiv.org/abs/2612.15841)|null|
 |**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|Ruoxi Liu et.al.|[2612.15402](http://arxiv.org/abs/2612.15402)|null|
 |**2026-12-07**|**Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives**|Shugang Hao et.al.|[2612.10364](http://arxiv.org/abs/2612.10364)|null|
 |**2026-12-01**|**FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment**|Jiachao Zhang et.al.|[2612.00961](http://arxiv.org/abs/2612.00961)|null|
-|**2026-12-03**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
+|**2026-12-10**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
 |**2026-11-30**|**Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck**|Danil Gusak et.al.|[2611.40864](http://arxiv.org/abs/2611.40864)|null|
 |**2026-11-29**|**Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task**|Li He et.al.|[2611.39347](http://arxiv.org/abs/2611.39347)|null|
 |**2026-11-28**|**RoTA: Role-Preserving Table Alignment for Frozen LLMs**|Zixuan Zeng et.al.|[2611.38663](http://arxiv.org/abs/2611.38663)|null|
@@ -845,6 +851,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge**|Leikun Yin et.al.|[2612.18198](http://arxiv.org/abs/2612.18198)|null|
 |**2026-12-08**|**LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know**|Jianfei Ma et.al.|[2612.12830](http://arxiv.org/abs/2612.12830)|null|
 |**2026-12-07**|**LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams**|Frederick von Rönge et.al.|[2612.11563](http://arxiv.org/abs/2612.11563)|null|
 |**2026-12-07**|**Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**|Xiangpeng Deng et.al.|[2612.10185](http://arxiv.org/abs/2612.10185)|null|

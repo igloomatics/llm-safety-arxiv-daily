@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -17,6 +17,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
+|**2026-12-11**|**Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification**|Bence Korpa et.al.|[2612.18826](http://arxiv.org/abs/2612.18826)|null|
+|**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
+|**2026-12-11**|**RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents**|Xiangcheng Zhan et.al.|[2612.18054](http://arxiv.org/abs/2612.18054)|null|
+|**2026-12-11**|**TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection**|Ruofan Liu et.al.|[2612.17952](http://arxiv.org/abs/2612.17952)|null|
 |**2026-12-10**|**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**|Yifei Wang et.al.|[2612.16134](http://arxiv.org/abs/2612.16134)|null|
 |**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|null|
 |**2026-12-09**|**Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents**|Harini Dandu et.al.|[2612.15167](http://arxiv.org/abs/2612.15167)|null|
@@ -684,17 +689,18 @@
 |**2026-02-01**|**SMCP: Secure Model Context Protocol**|Xinyi Hou et.al.|[2602.01129](http://arxiv.org/abs/2602.01129)|null|
 |**2026-01-31**|**Bypassing Prompt Injection Detectors through Evasive Injections**|Md Jahedur Rahman et.al.|[2602.00750](http://arxiv.org/abs/2602.00750)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## LLM Alignment
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
 |**2026-12-09**|**VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation**|Saeid Rajabi et.al.|[2612.15841](http://arxiv.org/abs/2612.15841)|null|
 |**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|Ruoxi Liu et.al.|[2612.15402](http://arxiv.org/abs/2612.15402)|null|
 |**2026-12-07**|**Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives**|Shugang Hao et.al.|[2612.10364](http://arxiv.org/abs/2612.10364)|null|
 |**2026-12-01**|**FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment**|Jiachao Zhang et.al.|[2612.00961](http://arxiv.org/abs/2612.00961)|null|
-|**2026-12-03**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
+|**2026-12-10**|**From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation**|Yuxi Huang et.al.|[2611.41578](http://arxiv.org/abs/2611.41578)|null|
 |**2026-11-30**|**Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck**|Danil Gusak et.al.|[2611.40864](http://arxiv.org/abs/2611.40864)|null|
 |**2026-11-29**|**Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task**|Li He et.al.|[2611.39347](http://arxiv.org/abs/2611.39347)|null|
 |**2026-11-28**|**RoTA: Role-Preserving Table Alignment for Frozen LLMs**|Zixuan Zeng et.al.|[2611.38663](http://arxiv.org/abs/2611.38663)|null|
@@ -853,12 +859,13 @@
 |**2026-01-24**|**Conformal Feedback Alignment: Quantifying Answer-Level Reliability for Robust LLM Alignment**|Tiejin Chen et.al.|[2601.17329](http://arxiv.org/abs/2601.17329)|null|
 |**2026-01-20**|**CommunityBench: Benchmarking Community-Level Alignment across Diverse Groups and Tasks**|Jiayu Lin et.al.|[2601.13669](http://arxiv.org/abs/2601.13669)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## LLM Hallucination
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge**|Leikun Yin et.al.|[2612.18198](http://arxiv.org/abs/2612.18198)|null|
 |**2026-12-08**|**LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know**|Jianfei Ma et.al.|[2612.12830](http://arxiv.org/abs/2612.12830)|null|
 |**2026-12-07**|**LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams**|Frederick von Rönge et.al.|[2612.11563](http://arxiv.org/abs/2612.11563)|null|
 |**2026-12-07**|**Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**|Xiangpeng Deng et.al.|[2612.10185](http://arxiv.org/abs/2612.10185)|null|
@@ -982,7 +989,7 @@
 |**2026-01-20**|**AI Sycophancy: How Users Flag and Respond**|Kazi Noshin et.al.|[2601.10467](http://arxiv.org/abs/2601.10467)|null|
 |**2026-01-12**|**Automating API Documentation from Crowdsourced Knowledge**|Bonan Kou et.al.|[2601.08036](http://arxiv.org/abs/2601.08036)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## LLM Privacy
 
@@ -1031,5 +1038,5 @@
 |**2025-10-21**|**Building Trust in Clinical LLMs: Bias Analysis and Dataset Transparency**|Svetlana Maslenkova et.al.|[2510.18556](http://arxiv.org/abs/2510.18556)|null|
 |**2025-10-12**|**Therapeutic AI and the Hidden Risks of Over-Disclosure: An Embedded AI-Literacy Framework for Mental Health Privacy**|Soraya S. Anvari et.al.|[2510.10805](http://arxiv.org/abs/2510.10805)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
