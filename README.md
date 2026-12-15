@@ -17,6 +17,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Benchmarking hosted and local System One models on regulated and sensitive text**|Shaman Narayanasamy et.al.|[2612.22646](http://arxiv.org/abs/2612.22646)|null|
+|**2026-12-14**|**Be Careful What LLM Agents Automate in HPC Scientific Workflows**|Qinrun Dai et.al.|[2612.21307](http://arxiv.org/abs/2612.21307)|null|
+|**2026-12-12**|**AI Agent Governance with Formal Verification**|Jie-Jing Shao et.al.|[2612.19882](http://arxiv.org/abs/2612.19882)|null|
+|**2026-12-11**|**Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study**|Boyang Yi et.al.|[2612.19294](http://arxiv.org/abs/2612.19294)|null|
+|**2026-12-11**|**AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference**|Songze Li et.al.|[2612.19208](http://arxiv.org/abs/2612.19208)|null|
 |**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
 |**2026-12-11**|**Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification**|Bence Korpa et.al.|[2612.18826](http://arxiv.org/abs/2612.18826)|null|
 |**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
@@ -865,6 +870,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs**|Yangfu Zhu et.al.|[2612.21710](http://arxiv.org/abs/2612.21710)|null|
+|**2026-12-12**|**Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet**|Fangqi Bi et.al.|[2612.19986](http://arxiv.org/abs/2612.19986)|null|
 |**2026-12-11**|**SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge**|Leikun Yin et.al.|[2612.18198](http://arxiv.org/abs/2612.18198)|null|
 |**2026-12-08**|**LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know**|Jianfei Ma et.al.|[2612.12830](http://arxiv.org/abs/2612.12830)|null|
 |**2026-12-07**|**LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams**|Frederick von Rönge et.al.|[2612.11563](http://arxiv.org/abs/2612.11563)|null|
