@@ -2,11 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure**|Guanqiao Chen et.al.|[2612.24421](http://arxiv.org/abs/2612.24421)|null|
+|**2026-12-14**|**SIEVE: Scalable Interpretability & EValuation Engine**|Jonathan F. Jao et.al.|[2612.24307](http://arxiv.org/abs/2612.24307)|null|
+|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|null|
+|**2026-12-14**|**Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**|Ruiyang Xu et.al.|[2612.23339](http://arxiv.org/abs/2612.23339)|null|
+|**2026-12-14**|**When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols**|Markiian Chaklosh et.al.|[2612.23265](http://arxiv.org/abs/2612.23265)|null|
+|**2026-12-14**|**Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw**|Chijin Zhou et.al.|[2612.23098](http://arxiv.org/abs/2612.23098)|null|
 |**2026-12-14**|**Benchmarking hosted and local System One models on regulated and sensitive text**|Shaman Narayanasamy et.al.|[2612.22646](http://arxiv.org/abs/2612.22646)|null|
 |**2026-12-14**|**Be Careful What LLM Agents Automate in HPC Scientific Workflows**|Qinrun Dai et.al.|[2612.21307](http://arxiv.org/abs/2612.21307)|null|
 |**2026-12-12**|**AI Agent Governance with Formal Verification**|Jie-Jing Shao et.al.|[2612.19882](http://arxiv.org/abs/2612.19882)|null|
@@ -688,6 +694,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Modular Representation Steering for Multi-Attribute LLM Alignment**|Chaojian Shi et.al.|[2612.24285](http://arxiv.org/abs/2612.24285)|null|
 |**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
 |**2026-12-09**|**VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation**|Saeid Rajabi et.al.|[2612.15841](http://arxiv.org/abs/2612.15841)|null|
 |**2026-12-09**|**MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing**|Ruoxi Liu et.al.|[2612.15402](http://arxiv.org/abs/2612.15402)|null|
