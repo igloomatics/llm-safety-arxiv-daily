@@ -17,6 +17,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Negotiation-Based Attacks on Language Model Agents**|Abhimanyu Hans et.al.|[2612.29325](http://arxiv.org/abs/2612.29325)|null|
+|**2026-12-17**|**Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection**|Wenxuan Li et.al.|[2612.29076](http://arxiv.org/abs/2612.29076)|null|
+|**2026-12-17**|**Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models**|Dat Nguyen et.al.|[2612.28745](http://arxiv.org/abs/2612.28745)|null|
+|**2026-12-17**|**Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents**|Zezhong Ren et.al.|[2612.28020](http://arxiv.org/abs/2612.28020)|null|
 |**2026-12-16**|**Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents**|Aymen Fakhreddine et.al.|[2612.26947](http://arxiv.org/abs/2612.26947)|null|
 |**2026-12-16**|**Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents**|Yang Gao et.al.|[2612.26127](http://arxiv.org/abs/2612.26127)|null|
 |**2026-12-15**|**SafeServe: Securing LLM Agents via Introspective Serving**|Yibo Zhao et.al.|[2612.25579](http://arxiv.org/abs/2612.25579)|null|
@@ -710,6 +714,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share**|Maria K. Tzevelekou et.al.|[2612.28320](http://arxiv.org/abs/2612.28320)|null|
 |**2026-12-16**|**Are we aligned yet?**|Shiyun Dong et.al.|[2612.27075](http://arxiv.org/abs/2612.27075)|null|
 |**2026-12-15**|**Modular Representation Steering for Multi-Attribute LLM Alignment**|Chaojian Shi et.al.|[2612.24285](http://arxiv.org/abs/2612.24285)|null|
 |**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
