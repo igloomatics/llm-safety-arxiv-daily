@@ -2,11 +2,12 @@
 layout: default
 ---
 
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving**|Fozle Rabbi Shafi et.al.|[2612.29683](http://arxiv.org/abs/2612.29683)|null|
 |**2026-12-17**|**Negotiation-Based Attacks on Language Model Agents**|Abhimanyu Hans et.al.|[2612.29325](http://arxiv.org/abs/2612.29325)|null|
 |**2026-12-17**|**Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection**|Wenxuan Li et.al.|[2612.29076](http://arxiv.org/abs/2612.29076)|null|
 |**2026-12-17**|**Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models**|Dat Nguyen et.al.|[2612.28745](http://arxiv.org/abs/2612.28745)|null|
