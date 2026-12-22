@@ -17,6 +17,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection**|Georgios Koutidis et.al.|[2612.34533](http://arxiv.org/abs/2612.34533)|null|
+|**2026-12-21**|**Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models**|Takufumi Abe et.al.|[2612.34443](http://arxiv.org/abs/2612.34443)|null|
+|**2026-12-21**|**REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents**|Fabio Aliberti et.al.|[2612.34437](http://arxiv.org/abs/2612.34437)|null|
+|**2026-12-21**|**Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs**|Lin Du et.al.|[2612.33987](http://arxiv.org/abs/2612.33987)|null|
+|**2026-12-20**|**Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants**|Rabimba Karanjai et.al.|[2612.33442](http://arxiv.org/abs/2612.33442)|null|
+|**2026-12-19**|**PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies**|Mengxiao Wang et.al.|[2612.32569](http://arxiv.org/abs/2612.32569)|null|
+|**2026-12-19**|**Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services**|Haowen Pan et.al.|[2612.32338](http://arxiv.org/abs/2612.32338)|null|
+|**2026-12-19**|**Prompt Injection That Survives Recovery in LLM Agents**|S M Asif Hossain et.al.|[2612.31782](http://arxiv.org/abs/2612.31782)|null|
+|**2026-12-18**|**Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning**|Mahyar Mahmoudi et.al.|[2612.31553](http://arxiv.org/abs/2612.31553)|null|
 |**2026-12-17**|**When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving**|Fozle Rabbi Shafi et.al.|[2612.29683](http://arxiv.org/abs/2612.29683)|null|
 |**2026-12-17**|**Negotiation-Based Attacks on Language Model Agents**|Abhimanyu Hans et.al.|[2612.29325](http://arxiv.org/abs/2612.29325)|null|
 |**2026-12-17**|**Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection**|Wenxuan Li et.al.|[2612.29076](http://arxiv.org/abs/2612.29076)|null|
@@ -715,6 +724,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space**|Baiyang Dai et.al.|[2612.35476](http://arxiv.org/abs/2612.35476)|null|
 |**2026-12-17**|**Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share**|Maria K. Tzevelekou et.al.|[2612.28320](http://arxiv.org/abs/2612.28320)|null|
 |**2026-12-16**|**Are we aligned yet?**|Shiyun Dong et.al.|[2612.27075](http://arxiv.org/abs/2612.27075)|null|
 |**2026-12-15**|**Modular Representation Steering for Multi-Attribute LLM Alignment**|Chaojian Shi et.al.|[2612.24285](http://arxiv.org/abs/2612.24285)|null|
@@ -1020,6 +1030,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-19**|**MedBiasBench: Medical Question Benchmark for LLM Bias Estimation**|Maria-Ruxandra Gontescu et.al.|[2612.32087](http://arxiv.org/abs/2612.32087)|null|
 |**2026-12-16**|**Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels**|Jing Wang et.al.|[2612.27149](http://arxiv.org/abs/2612.27149)|null|
 |**2026-12-07**|**BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection**|Akash Bonagiri et.al.|[2612.12091](http://arxiv.org/abs/2612.12091)|null|
 |**2026-12-02**|**SABER: Semantics-Anchored Prompt Obfuscation Optimizer Toward Practical LLM Privacy and IP Protection**|Yaxin Li et.al.|[2612.03659](http://arxiv.org/abs/2612.03659)|null|
