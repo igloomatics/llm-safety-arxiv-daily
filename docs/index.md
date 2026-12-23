@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents**|Radouane Bouchekir et.al.|[2612.36688](http://arxiv.org/abs/2612.36688)|null|
+|**2026-12-22**|**Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents**|Mohammed Alshaalan et.al.|[2612.36512](http://arxiv.org/abs/2612.36512)|null|
+|**2026-12-22**|**DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs**|Guiyi Zeng et.al.|[2612.36208](http://arxiv.org/abs/2612.36208)|null|
+|**2026-12-22**|**Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models**|Georgios Politis et.al.|[2612.36131](http://arxiv.org/abs/2612.36131)|null|
+|**2026-12-21**|**FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems**|Shuquan Wang et.al.|[2612.35728](http://arxiv.org/abs/2612.35728)|null|
 |**2026-12-21**|**Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection**|Georgios Koutidis et.al.|[2612.34533](http://arxiv.org/abs/2612.34533)|null|
 |**2026-12-21**|**Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models**|Takufumi Abe et.al.|[2612.34443](http://arxiv.org/abs/2612.34443)|null|
 |**2026-12-21**|**REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents**|Fabio Aliberti et.al.|[2612.34437](http://arxiv.org/abs/2612.34437)|null|
