@@ -17,6 +17,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Securing Agentic AI with OS-Level Intent-Driven Capabilities**|Miguel Lourenço et.al.|[2612.38895](http://arxiv.org/abs/2612.38895)|null|
+|**2026-12-23**|**IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines**|Sudalai Rajkumar et.al.|[2612.38423](http://arxiv.org/abs/2612.38423)|null|
+|**2026-12-22**|**Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems**|Marlena Flüh et.al.|[2612.37946](http://arxiv.org/abs/2612.37946)|null|
 |**2026-12-22**|**AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents**|Radouane Bouchekir et.al.|[2612.36688](http://arxiv.org/abs/2612.36688)|null|
 |**2026-12-22**|**Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents**|Mohammed Alshaalan et.al.|[2612.36512](http://arxiv.org/abs/2612.36512)|null|
 |**2026-12-22**|**DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs**|Guiyi Zeng et.al.|[2612.36208](http://arxiv.org/abs/2612.36208)|null|
@@ -729,6 +732,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset**|Amina Imam Abubakar et.al.|[2612.37883](http://arxiv.org/abs/2612.37883)|null|
 |**2026-12-21**|**When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space**|Baiyang Dai et.al.|[2612.35476](http://arxiv.org/abs/2612.35476)|null|
 |**2026-12-17**|**Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share**|Maria K. Tzevelekou et.al.|[2612.28320](http://arxiv.org/abs/2612.28320)|null|
 |**2026-12-16**|**Are we aligned yet?**|Shiyun Dong et.al.|[2612.27075](http://arxiv.org/abs/2612.27075)|null|
