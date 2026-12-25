@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -893,9 +893,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Enhancing LLM Factuality for Structured Data**|Kellen Tan Cheng et.al.|[2612.40200](http://arxiv.org/abs/2612.40200)|null|
 |**2026-12-14**|**Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs**|Yangfu Zhu et.al.|[2612.21710](http://arxiv.org/abs/2612.21710)|null|
 |**2026-12-12**|**Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet**|Fangqi Bi et.al.|[2612.19986](http://arxiv.org/abs/2612.19986)|null|
-|**2026-12-11**|**SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge**|Leikun Yin et.al.|[2612.18198](http://arxiv.org/abs/2612.18198)|null|
+|**2026-12-23**|**SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge**|Leikun Yin et.al.|[2612.18198](http://arxiv.org/abs/2612.18198)|null|
 |**2026-12-08**|**LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know**|Jianfei Ma et.al.|[2612.12830](http://arxiv.org/abs/2612.12830)|null|
 |**2026-12-07**|**LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams**|Frederick von Rönge et.al.|[2612.11563](http://arxiv.org/abs/2612.11563)|null|
 |**2026-12-07**|**Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models**|Xiangpeng Deng et.al.|[2612.10185](http://arxiv.org/abs/2612.10185)|null|
