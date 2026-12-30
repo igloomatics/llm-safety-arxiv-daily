@@ -2,11 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes**|Zhiyu Shen et.al.|[2612.46545](http://arxiv.org/abs/2612.46545)|null|
+|**2026-12-29**|**Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**|Weixian Deng et.al.|[2612.46389](http://arxiv.org/abs/2612.46389)|null|
+|**2026-12-29**|**CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection**|Weikai Lu et.al.|[2612.46006](http://arxiv.org/abs/2612.46006)|null|
 |**2026-12-28**|**Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models**|Travis Lelle et.al.|[2612.45073](http://arxiv.org/abs/2612.45073)|null|
 |**2026-12-28**|**Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies**|Itamar Eliakim et.al.|[2612.44514](http://arxiv.org/abs/2612.44514)|null|
 |**2026-12-28**|**Agentic AI in System-on-Chip Design and Verification: A Survey**|Muhammed Kawser Ahmed et.al.|[2612.44367](http://arxiv.org/abs/2612.44367)|null|
@@ -909,6 +912,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy**|Yuchen Wu et.al.|[2612.46433](http://arxiv.org/abs/2612.46433)|null|
 |**2026-12-24**|**Enhancing LLM Factuality for Structured Data**|Kellen Tan Cheng et.al.|[2612.40200](http://arxiv.org/abs/2612.40200)|null|
 |**2026-12-14**|**Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs**|Yangfu Zhu et.al.|[2612.21710](http://arxiv.org/abs/2612.21710)|null|
 |**2026-12-12**|**Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet**|Fangqi Bi et.al.|[2612.19986](http://arxiv.org/abs/2612.19986)|null|
