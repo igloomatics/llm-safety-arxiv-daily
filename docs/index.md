@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
