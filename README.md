@@ -17,6 +17,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems**|Zakaria Elghazzali et.al.|[2612.47747](http://arxiv.org/abs/2612.47747)|null|
+|**2026-12-30**|**SAGA: Self-Improving Agents with Guarantees under Adversarial Validation**|Jihun Hamm et.al.|[2612.47508](http://arxiv.org/abs/2612.47508)|null|
+|**2026-12-29**|**SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls**|Vivek Kumar Singh et.al.|[2612.47444](http://arxiv.org/abs/2612.47444)|null|
 |**2026-12-29**|**ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes**|Zhiyu Shen et.al.|[2612.46545](http://arxiv.org/abs/2612.46545)|null|
 |**2026-12-29**|**Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**|Weixian Deng et.al.|[2612.46389](http://arxiv.org/abs/2612.46389)|null|
 |**2026-12-29**|**CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection**|Weikai Lu et.al.|[2612.46006](http://arxiv.org/abs/2612.46006)|null|
@@ -1060,6 +1063,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil**|Mohana Ramnath et.al.|[2612.48804](http://arxiv.org/abs/2612.48804)|null|
 |**2026-12-19**|**MedBiasBench: Medical Question Benchmark for LLM Bias Estimation**|Maria-Ruxandra Gontescu et.al.|[2612.32087](http://arxiv.org/abs/2612.32087)|null|
 |**2026-12-16**|**Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels**|Jing Wang et.al.|[2612.27149](http://arxiv.org/abs/2612.27149)|null|
 |**2026-12-07**|**BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection**|Akash Bonagiri et.al.|[2612.12091](http://arxiv.org/abs/2612.12091)|null|
