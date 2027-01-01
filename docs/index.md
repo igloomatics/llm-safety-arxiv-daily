@@ -2,11 +2,13 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 ## LLM Safety
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal**|Bhavin Patel et.al.|[2612.50533](http://arxiv.org/abs/2612.50533)|null|
+|**2026-12-30**|**Failed Jailbreaks Can Still Break Your LLM**|Chengzhi Martin Hu et.al.|[2612.49454](http://arxiv.org/abs/2612.49454)|null|
 |**2026-12-30**|**Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems**|Zakaria Elghazzali et.al.|[2612.47747](http://arxiv.org/abs/2612.47747)|null|
 |**2026-12-30**|**SAGA: Self-Improving Agents with Guarantees under Adversarial Validation**|Jihun Hamm et.al.|[2612.47508](http://arxiv.org/abs/2612.47508)|null|
 |**2026-12-29**|**SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls**|Vivek Kumar Singh et.al.|[2612.47444](http://arxiv.org/abs/2612.47444)|null|
@@ -915,6 +917,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users**|Daisuke Kikuta et.al.|[2612.50619](http://arxiv.org/abs/2612.50619)|null|
 |**2026-12-29**|**From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy**|Yuchen Wu et.al.|[2612.46433](http://arxiv.org/abs/2612.46433)|null|
 |**2026-12-24**|**Enhancing LLM Factuality for Structured Data**|Kellen Tan Cheng et.al.|[2612.40200](http://arxiv.org/abs/2612.40200)|null|
 |**2026-12-14**|**Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs**|Yangfu Zhu et.al.|[2612.21710](http://arxiv.org/abs/2612.21710)|null|
